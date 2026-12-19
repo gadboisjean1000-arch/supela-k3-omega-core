@@ -10,7 +10,21 @@ python .\supela_bundle_and_test.py
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Write-Host ""
-Write-Host "=== 3. Compilation Rust Release (supela-verify) ==="
+Write-Host "=== 3. Verification Rust (supela-verify) ==="
+$cargoCmd = Get-Command cargo -ErrorAction SilentlyContinue
+if (-not $cargoCmd -and (Test-Path "$env:USERPROFILE\.cargo\bin\cargo.exe")) {
+    $env:Path = "$env:USERPROFILE\.cargo\bin;$env:Path"
+    $cargoCmd = Get-Command cargo -ErrorAction SilentlyContinue
+}
+
+if (-not $cargoCmd) {
+    Write-Host "[SKIP] cargo introuvable dans le PATH."
+    Write-Host "       Pour activer le binaire Rust : winget install Rustlang.Rustup"
+    Write-Host ""
+    Write-Host "=== VERIFICATION PYTHON SUPELA REUSSIE (Rust ignore) ==="
+    exit 0
+}
+
 cargo build --release --quiet
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
