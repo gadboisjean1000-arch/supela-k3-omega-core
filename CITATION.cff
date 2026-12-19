@@ -10,7 +10,7 @@ authors:
     country: "CA"
     # Remplacer par votre ORCID réel (format: https://orcid.org/0000-0000-0000-0000)
     # orcid: "https://orcid.org/0000-0000-0000-0000"
-repository-code: "https://github.com/gadboisjean1000-arch/supela-k3-workspace"
+repository-code: "https://github.com/gadboisjean1000-arch/supela-k3-omega-core"
 license: "MIT"
 version: "0.1.0"
 date-released: "2026-12-19"
