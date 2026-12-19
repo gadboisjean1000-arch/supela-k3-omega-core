@@ -1,0 +1,22 @@
+{
+  "schema": "supela.proof.v1",
+  "seq": 1,
+  "prev_root_blake3": "0000000000000000000000000000000000000000000000000000000000000000",
+  "state_root_blake3": "53e9752fd7aac0402f04a3bc770035c97601f9254891cc545f49ff030bce8910",
+  "payload_blake3": "53e9752fd7aac0402f04a3bc770035c97601f9254891cc545f49ff030bce8910",
+  "merkle_inclusion": {
+    "leaf_index": 0,
+    "siblings": []
+  },
+  "policy": {
+    "engine": "opa",
+    "bundle_blake3": "6bf0ebabbb3f10a5791be01aff7b6f175294115d61752fac21d2cebbf35175aa",
+    "decision": "allow",
+    "input_blake3": "acdf50775134edc9053423940e74226e78b323e4a10d5f4634c914c582b94d91"
+  },
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "supela-k3-prod-2026-01",
+    "sig_hex": "157ab33e031883f2092c7a42a7e023e3773a8b4a82713f1396e90a6189787d9ba7ec10a7b60f384782e0d17b0a2193a50838305bd98e3a8d50876f3828246b0d"
+  }
+}

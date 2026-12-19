@@ -1,0 +1,25 @@
+{
+  "title": "Supela-K3-Ω : Noyau d'intégrité, vérificateur hors-ligne et garde-fou K3/OPA",
+  "upload_type": "software",
+  "description": "Implémentation local-first (0$ PMU) du noyau de vérification hors-ligne Supela v1 (Rust & Python, Ed25519, BLAKE3, arbres de Merkle, étalon fond_0), du garde-fou K3/OPA devant agent IA local (Write-Ahead WORM synchrone + sandbox RESET*), et des primitives de gouvernance LC-11, LC-12 et IVI-Ω.",
+  "creators": [
+    {
+      "name": "Gadbois, Jean-François",
+      "affiliation": "Montréal, Québec, Canada"
+    }
+  ],
+  "keywords": [
+    "Supela-K3-Omega",
+    "Zero-Trust",
+    "BLAKE3",
+    "Ed25519",
+    "Merkle Tree",
+    "OPA Rego",
+    "WORM Ledger",
+    "Fail-Closed",
+    "fond_0"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "fra"
+}

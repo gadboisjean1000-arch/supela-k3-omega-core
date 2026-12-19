@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Private cryptographic keys (NEVER commit .pem private keys)
+keys/*.pem
+
+# Runtime WORM ledger & ephemeral sandbox
+worm_ledger.jsonl
+sandbox/
+*.tmp

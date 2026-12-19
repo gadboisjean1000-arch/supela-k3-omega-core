@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Supela-K3-Ω : Noyau d'intégrité, vérificateur hors-ligne et garde-fou K3/OPA"
+message: "Si vous utilisez ou référencez Supela-K3-Ω, veuillez citer ce dépôt."
+type: software
+authors:
+  - family-names: "Gadbois"
+    given-names: "Jean-François"
+    alias: "Jef"
+    city: "Montréal"
+    country: "CA"
+    # Remplacer par votre ORCID réel (format: https://orcid.org/0000-0000-0000-0000)
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/gadboisjean1000-arch/supela-k3-workspace"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-19"
+keywords:
+  - supela
+  - zero-trust
+  - blake3
+  - ed25519
+  - merkle-tree
+  - opa-rego
+  - worm-ledger
+  - fail-closed
